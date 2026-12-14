@@ -29,6 +29,8 @@ I ship against fixed dates, regulator approvals, and client deadlines. On the si
 
 *Built with AI-assisted development: I define the problem, prompt, test, and merge.*
 
+**[agent-project-template](https://github.com/djennings016/agent-project-template)**: A copy-paste delivery scaffold for running AI agents like a real software team — claim leases (WIP control), SHA-256 hash-locked task briefs, blind cross-model QA, and a zero-dependency Python gate (`check_packet.py`) that enforces verbatim evidence packets. Adapted from [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law).
+`GitHub Templates` · `Python` · `Agent Governance` · `QA Automation`
 ---
 
 ### Toolbox
