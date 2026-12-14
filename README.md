@@ -27,10 +27,10 @@ I ship against fixed dates, regulator approvals, and client deadlines. On the si
 **[lean-canadian-law](https://github.com/richardsondx/lean-canadian-law/pulls?q=author%3Adjennings016)** (contributor): Canadian federal law formalized in Lean 4, covering Income Tax Act, EI, and CPP blocks, plus cross-family bilingual (EN/FR) verification audits.  
 `Lean 4` · `Python`
 
-*Built with AI-assisted development: I define the problem, prompt, test, and merge.*
+**[agent-project-template](https://github.com/djennings016/agent-project-template)**: Reusable delivery scaffold for AI-agent projects — claim leases, hash-locked task briefs, blind cross-model QA, and a Python evidence gate (`check_packet.py`). Adapted from `lean-canadian-law`.  
+`GitHub Templates` · `Python` · `QA Automation`
 
-**[agent-project-template](https://github.com/djennings016/agent-project-template)**: A copy-paste delivery scaffold for running AI agents like a real software team — claim leases (WIP control), SHA-256 hash-locked task briefs, blind cross-model QA, and a zero-dependency Python gate (`check_packet.py`) that enforces verbatim evidence packets. Adapted from [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law).
-`GitHub Templates` · `Python` · `Agent Governance` · `QA Automation`
+*Built with AI-assisted development: I define the problem, prompt, test, and merge.*
 ---
 
 ### Toolbox
